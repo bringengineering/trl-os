@@ -1,0 +1,472 @@
+# TRL 1: 기초 연구 단계 - 상세 내용
+# 25개 큰 틀, 1,500개 이상 세부 항목
+
+trl_1:
+  period: "6개월~1년"
+  total_categories: 25
+  
+  categories:
+    # 1. CBR 알고리즘 심층 연구
+    cbr_research:
+      title: "CBR(사례 기반 추론) 알고리즘 심층 연구"
+      description: "CBR 4단계 프로세스, 유사도 계산, KNN 변형 등 50개 세부 조사 항목"
+      detail_file: "TRL1_01_CBR_알고리즘_심층연구.md"
+      items_count: 50
+      key_items:
+        - "CBR 4단계 프로세스 (Retrieve, Reuse, Revise, Retain)"
+        - "유사도 계산 알고리즘 20종 비교"
+        - "KNN 알고리즘 변형 10종"
+        - "특징 추출 기법 15종"
+        - "CBR 적용 분야별 사례 100건"
+      data_collection:
+        papers: "100~150편"
+        patents: "50건"
+        opensource: "15개"
+        commercial: "10개"
+      responsible: "연구원 1명 (AI/ML 전공)"
+      duration: "1.5~2개월"
+    
+    # 2. 재난 유형별 심층 분석
+    disaster_analysis:
+      title: "재난 유형별 심층 분석"
+      description: "기상/지질/인적/기타 재난 80개 세부 조사 항목"
+      detail_file: "TRL1_02_재난유형별_심층분석.md"
+      items_count: 80
+      subcategories:
+        weather: "기상 재난 (30개)"
+        geological: "지질 재난 (20개)"
+        human: "인적 재난 (20개)"
+        other: "기타 재난 (10개)"
+      data_collection:
+        cases: "500~1,000건"
+        reports: "100건"
+        news: "500건"
+        papers: "80편"
+      responsible: "연구원 1명 (재난안전 전공) + 보조 1명"
+      duration: "2~3개월"
+    
+    # 3. 에너지 인프라 전체 체계 조사
+    energy_infrastructure:
+      title: "에너지 인프라 전체 체계 조사"
+      description: "발전/송전/변전/배전 설비 100개 세부 조사 항목"
+      detail_file: "TRL1_03_에너지인프라_전체체계.md"
+      items_count: 100
+      subcategories:
+        generation: "발전 설비 (25개)"
+        transmission: "송전 설비 (25개)"
+        substation: "변전 설비 (25개)"
+        distribution: "배전 설비 (25개)"
+      data_collection:
+        kepco_data: "50건"
+        power_companies: "30건"
+        statistics: "10년치"
+        gis_data: "위치 데이터"
+      responsible: "연구원 1명 (전기공학 전공) + 전문가 자문 5명"
+      duration: "2~3개월"
+    
+    # 4. BIM 전체 생태계 조사
+    bim_ecosystem:
+      title: "BIM 전체 생태계 조사"
+      description: "BIM 기초, 파일 포맷, 소프트웨어, 라이브러리 70개 세부 조사 항목"
+      detail_file: "TRL1_04_BIM_전체생태계.md"
+      items_count: 70
+      subcategories:
+        basics: "BIM 기초 (20개)"
+        formats: "BIM 파일 포맷 (15개)"
+        software: "BIM 소프트웨어 (20개)"
+        libraries: "BIM 라이브러리 (15개)"
+      data_collection:
+        papers: "50편"
+        manuals: "20개"
+        projects: "30개"
+        samples: "50개"
+      responsible: "연구원 1명 (건축/토목 전공) + BIM 전문가 자문 3명"
+      duration: "1.5~2개월"
+    
+    # 5. AI/ML 알고리즘 전체 비교
+    ai_ml_comparison:
+      title: "AI/ML 알고리즘 전체 비교"
+      description: "전통적 ML, 딥러닝, 의사결정 AI 60개 세부 조사 항목"
+      detail_file: "TRL1_05_AI_ML_알고리즘_비교.md"
+      items_count: 60
+      subcategories:
+        traditional_ml: "전통적 기계학습 (20개)"
+        deep_learning: "딥러닝 (20개)"
+        decision_ai: "의사결정 AI (20개)"
+      data_collection:
+        papers: "100편"
+        code: "50개"
+        datasets: "20개"
+        reports: "30건"
+      responsible: "연구원 1명 (AI/ML 전공)"
+      duration: "2개월"
+    
+    # 6. 국내외 법규/정책 전체 DB
+    legal_policy:
+      title: "국내외 법규/정책 전체 DB"
+      description: "재난안전/에너지/건설/환경 법규 100개 세부 조사 항목"
+      detail_file: "TRL1_06_법규_정책_DB.md"
+      items_count: 100
+      subcategories:
+        disaster_safety: "재난안전 법규 (30개)"
+        energy: "에너지 법규 (30개)"
+        construction: "건설/토목 법규 (20개)"
+        environment: "환경/안전 법규 (20개)"
+      data_collection:
+        laws: "100건"
+        regulations: "200건"
+        guidelines: "80건"
+      responsible: "연구원 1명 (법학/행정학 배경) + 변호사 자문 1명"
+      duration: "2~3개월"
+    
+    # 7. 과거 재난 사례 전체 아카이브
+    disaster_cases:
+      title: "과거 재난 사례 전체 아카이브"
+      description: "국내/해외 재난 사례 90개 세부 조사 항목"
+      detail_file: "TRL1_07_재난사례_아카이브.md"
+      items_count: 90
+      subcategories:
+        domestic: "국내 재난 사례 (50개)"
+        international: "해외 재난 사례 (40개)"
+      data_collection:
+        database: "500~1,000건"
+        reports: "200건"
+        news: "1,000건"
+        papers: "100편"
+        media: "500건"
+      responsible: "연구원 1명 (재난관리 전공) + 데이터 수집 보조 2명"
+      duration: "2~3개월"
+    
+    # 8. 이해관계자 전체 맵핑
+    stakeholders:
+      title: "이해관계자 전체 맵핑"
+      description: "중앙정부/지자체/에너지공공기관/민간기업/건설 80개 세부 조사 항목"
+      detail_file: "TRL1_08_이해관계자_맵핑.md"
+      items_count: 80
+      subcategories:
+        central_government: "중앙 정부 (20개)"
+        local_government: "지방자치단체 (20개)"
+        energy_public: "에너지 공공기관 (15개)"
+        energy_private: "민간 에너지 기업 (10개)"
+        construction: "건설/엔지니어링 (15개)"
+      data_collection:
+        org_charts: "100개"
+        contacts: "300명"
+        budgets: "전체"
+        personnel: "전체"
+      responsible: "연구원 1명 (행정학/정책학) + 네트워크 분석 전문가 1명"
+      duration: "1.5~2개월"
+    
+    # 9. 데이터 소스 전체 목록화
+    data_sources:
+      title: "데이터 소스 전체 목록화"
+      description: "기상/재난/에너지/GIS/인프라 데이터 70개 세부 조사 항목"
+      detail_file: "TRL1_09_데이터소스_목록화.md"
+      items_count: 70
+      subcategories:
+        weather: "기상 데이터 (15개)"
+        disaster: "재난 데이터 (15개)"
+        energy: "에너지 데이터 (20개)"
+        gis: "GIS/공간 데이터 (10개)"
+        infrastructure: "인프라 데이터 (10개)"
+      data_collection:
+        api_specs: "50개"
+        samples: "70개"
+        update_cycles: "전체"
+        formats: "JSON/XML/CSV/SHP"
+      responsible: "개발자 1명 (데이터 엔지니어링) + 연구원 1명"
+      duration: "1.5~2개월"
+    
+    # 10. 유사 서비스/솔루션 벤치마킹
+    benchmarking:
+      title: "유사 서비스/솔루션 벤치마킹"
+      description: "국내/해외 솔루션, 학술 연구 60개 세부 조사 항목"
+      detail_file: "TRL1_10_유사서비스_벤치마킹.md"
+      items_count: 60
+      subcategories:
+        domestic: "국내 솔루션 (20개)"
+        international: "해외 솔루션 (20개)"
+        academic: "학술 연구/논문 (20개)"
+      data_collection:
+        reviews: "40개"
+        demos: "30개"
+        feedback: "20개"
+        prices: "20개"
+        papers: "400편"
+      responsible: "연구원 1명 (경영/기술 분석)"
+      duration: "1.5~2개월"
+    
+    # 11. 기술 스택 심층 탐색
+    tech_stack:
+      title: "기술 스택 심층 탐색"
+      description: "프로그래밍 언어, AI/ML 프레임워크, 웹 프레임워크, DB, 클라우드, 3D/BIM 80개 세부 조사 항목"
+      detail_file: "TRL1_11_기술스택_탐색.md"
+      items_count: 80
+      subcategories:
+        languages: "프로그래밍 언어 (10개)"
+        ai_ml: "AI/ML 프레임워크 (15개)"
+        web: "웹 프레임워크 (15개)"
+        database: "데이터베이스 (10개)"
+        cloud: "클라우드/인프라 (15개)"
+        bim_3d: "3D/BIM 라이브러리 (15개)"
+      data_collection:
+        comparisons: "80개"
+        benchmarks: "50개"
+        licenses: "전체"
+        cases: "200건"
+      responsible: "개발자 1명 (풀스택) + 아키텍트 자문 1명"
+      duration: "1.5개월"
+    
+    # 12. 데이터 구조 설계
+    data_structure:
+      title: "데이터 구조 설계"
+      description: "재난 사례/BIM/통합 데이터 모델 50개 세부 조사 항목"
+      detail_file: "TRL1_12_데이터구조_설계.md"
+      items_count: 50
+      subcategories:
+        disaster_model: "재난 사례 데이터 모델 (15개)"
+        bim_model: "BIM 데이터 모델 (15개)"
+        integrated_model: "통합 데이터 모델 (20개)"
+      data_collection:
+        erd: "5개 버전"
+        tables: "30개"
+        api_docs: "OpenAPI 3.0"
+        samples: "100건"
+      responsible: "데이터 아키텍트 1명 + DBA 1명"
+      duration: "1.5개월"
+    
+    # 13. UI/UX 디자인 연구
+    ui_ux:
+      title: "UI/UX 디자인 연구"
+      description: "재난 대시보드 사례, 데이터 시각화, UX 패턴 50개 세부 조사 항목"
+      detail_file: "TRL1_13_UI_UX_디자인.md"
+      items_count: 50
+      subcategories:
+        dashboard: "재난 대시보드 사례 (15개)"
+        visualization: "데이터 시각화 (15개)"
+        patterns: "UX 패턴 (20개)"
+      data_collection:
+        screenshots: "100장"
+        guidelines: "10개"
+        palettes: "20개"
+        wireframes: "30개"
+      responsible: "UI/UX 디자이너 1명 + 프론트엔드 개발자 1명"
+      duration: "1개월"
+    
+    # 14. 보안 및 개인정보보호
+    security:
+      title: "보안 및 개인정보보호"
+      description: "보안 위협, 개인정보보호, 인프라 보안, 정부 보안 40개 세부 조사 항목"
+      detail_file: "TRL1_14_보안_개인정보보호.md"
+      items_count: 40
+      subcategories:
+        threats: "보안 위협 분석 (10개)"
+        privacy: "개인정보보호 (10개)"
+        infrastructure: "인프라 보안 (10개)"
+        government: "정부/공공 보안 (10개)"
+      data_collection:
+        checklist: "100항목"
+        policies: "10건"
+        tools: "30개"
+        requirements: "3개"
+      responsible: "보안 전문가 1명 + 개인정보보호 담당자 1명"
+      duration: "1개월"
+    
+    # 15. 테스트 전략
+    testing:
+      title: "테스트 전략"
+      description: "테스트 유형, 도구, 시나리오 40개 세부 조사 항목"
+      detail_file: "TRL1_15_테스트_전략.md"
+      items_count: 40
+      subcategories:
+        types: "테스트 유형 (15개)"
+        tools: "테스트 도구 (15개)"
+        scenarios: "테스트 시나리오 (10개)"
+      data_collection:
+        test_cases: "200개"
+        scripts: "100개"
+        datasets: "50개"
+        plan: "1건"
+      responsible: "QA 엔지니어 1명 + 개발자"
+      duration: "1개월"
+    
+    # 16. 배포 및 운영 전략
+    deployment:
+      title: "배포 및 운영 전략"
+      description: "CI/CD, 인프라 구성, 운영 계획 40개 세부 조사 항목"
+      detail_file: "TRL1_16_배포_운영_전략.md"
+      items_count: 40
+      subcategories:
+        cicd: "CI/CD 파이프라인 (10개)"
+        infrastructure: "인프라 구성 (15개)"
+        operations: "운영 계획 (15개)"
+      data_collection:
+        diagrams: "5개"
+        scripts: "20개"
+        dashboards: "5개"
+        manuals: "1건"
+      responsible: "DevOps 엔지니어 1명 + 시스템 엔지니어 1명"
+      duration: "1개월"
+    
+    # 17. 프로젝트 관리 방법론
+    project_management:
+      title: "프로젝트 관리 방법론"
+      description: "애자일/스크럼, 프로젝트 계획, 협업 도구 40개 세부 조사 항목"
+      detail_file: "TRL1_17_프로젝트관리_방법론.md"
+      items_count: 40
+      subcategories:
+        agile: "애자일/스크럼 (15개)"
+        planning: "프로젝트 계획 (15개)"
+        tools: "협업 도구 (10개)"
+      data_collection:
+        plan: "1건"
+        wbs: "3레벨"
+        gantt: "1건"
+        templates: "10개"
+      responsible: "PM 1명"
+      duration: "0.5개월"
+    
+    # 18. 지식재산권 전략
+    ip_strategy:
+      title: "지식재산권 전략"
+      description: "특허 분석, 저작권 관리, 계약 관리 30개 세부 조사 항목"
+      detail_file: "TRL1_18_지식재산권_전략.md"
+      items_count: 30
+      subcategories:
+        patents: "특허 분석 (15개)"
+        copyright: "저작권 관리 (10개)"
+        contracts: "계약 관리 (5개)"
+      data_collection:
+        patents: "500건"
+        map: "1건"
+        licenses: "50개"
+        templates: "5개"
+      responsible: "특허 담당자 1명 + 변리사 자문 1명"
+      duration: "1개월"
+    
+    # 19. 비즈니스 모델 설계
+    business_model:
+      title: "비즈니스 모델 설계"
+      description: "수익 모델, 목표 고객, 시장 분석 50개 세부 조사 항목"
+      detail_file: "TRL1_19_비즈니스모델_설계.md"
+      items_count: 50
+      subcategories:
+        revenue: "수익 모델 (15개)"
+        customers: "목표 고객 (20개)"
+        market: "시장 분석 (15개)"
+      data_collection:
+        pricing: "1건"
+        customers: "500개"
+        reports: "5건"
+        canvas: "1건"
+      responsible: "사업 기획자 1명 + 재무 분석가 1명"
+      duration: "1.5개월"
+    
+    # 20. R&D 과제 및 자금 조달
+    funding:
+      title: "R&D 과제 및 자금 조달"
+      description: "정부 R&D, 민간 투자, 사업화 자금 40개 세부 조사 항목"
+      detail_file: "TRL1_20_R&D_자금조달.md"
+      items_count: 40
+      subcategories:
+        government: "정부 R&D 과제 (20개)"
+        private: "민간 투자 (10개)"
+        commercialization: "사업화 자금 (10개)"
+      data_collection:
+        announcements: "50건"
+        proposals: "10건"
+        investors: "100개"
+        plan: "1건"
+      responsible: "과제 기획자 1명 + CFO/재무 담당 1명"
+      duration: "1개월"
+    
+    # 21. 학습 및 교육 자료
+    learning:
+      title: "학습 및 교육 자료"
+      description: "온라인 강의, 도서, 커뮤니티 30개 세부 조사 항목"
+      detail_file: "TRL1_21_학습_교육자료.md"
+      items_count: 30
+      subcategories:
+        online: "온라인 강의 (10개)"
+        books: "도서 (10개)"
+        community: "커뮤니티/포럼 (10개)"
+      data_collection:
+        courses: "200개"
+        books: "120권"
+        roadmap: "5개"
+        certifications: "10개"
+      responsible: "팀 전체 (자기 주도 학습)"
+      duration: "지속적 (6개월~1년)"
+    
+    # 22. 파트너십 및 네트워킹
+    partnerships:
+      title: "파트너십 및 네트워킹"
+      description: "기술 파트너, 비즈니스 파트너, 네트워크 40개 세부 조사 항목"
+      detail_file: "TRL1_22_파트너십_네트워킹.md"
+      items_count: 40
+      subcategories:
+        tech: "기술 파트너 (15개)"
+        business: "비즈니스 파트너 (15개)"
+        network: "네트워크 (10개)"
+      data_collection:
+        partners: "100개"
+        mou: "5개"
+        proposals: "10개"
+        contacts: "200개"
+      responsible: "대표/임원 + BD 1명"
+      duration: "지속적 (전체 기간)"
+    
+    # 23. 마케팅 및 홍보 전략
+    marketing:
+      title: "마케팅 및 홍보 전략"
+      description: "브랜딩, 콘텐츠 마케팅, 퍼포먼스 마케팅 40개 세부 조사 항목"
+      detail_file: "TRL1_23_마케팅_홍보전략.md"
+      items_count: 40
+      subcategories:
+        branding: "브랜딩 (10개)"
+        content: "콘텐츠 마케팅 (15개)"
+        performance: "퍼포먼스 마케팅 (15개)"
+      data_collection:
+        plan: "1건"
+        calendar: "1년치"
+        budget: "분기별"
+        kpis: "10개"
+      responsible: "마케터 1명 + 콘텐츠 작가 1명"
+      duration: "1개월 (기획) + 지속적 (실행)"
+    
+    # 24. 법률 및 규제 준수
+    legal_compliance:
+      title: "법률 및 규제 준수"
+      description: "법인 설립, 근로 법규, 지식재산권 30개 세부 조사 항목"
+      detail_file: "TRL1_24_법률_규제준수.md"
+      items_count: 30
+      subcategories:
+        incorporation: "법인 설립 (10개)"
+        labor: "근로 법규 (10개)"
+        ip: "지식재산권 (10개)"
+      data_collection:
+        articles: "1건"
+        contracts: "3개"
+        rules: "1건"
+        opinions: "5건"
+      responsible: "노무사 자문 1명 + 변호사 자문 1명 + 변리사 자문 1명"
+      duration: "0.5개월"
+    
+    # 25. 지속 가능성 및 사회적 영향
+    sustainability:
+      title: "지속 가능성 및 사회적 영향"
+      description: "ESG, 사회적 가치, 윤리 경영 30개 세부 조사 항목"
+      detail_file: "TRL1_25_지속가능성_사회적영향.md"
+      items_count: 30
+      subcategories:
+        esg: "ESG (10개)"
+        social_value: "사회적 가치 (10개)"
+        ethics: "윤리 경영 (10개)"
+      data_collection:
+        standards: "5개"
+        sdgs: "17개"
+        guidelines: "10개"
+        report: "연간 1건"
+      responsible: "CSR 담당자 1명 (겸임)"
+      duration: "0.5개월 (기획) + 지속적 (실행)"
+

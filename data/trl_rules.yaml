@@ -1,0 +1,354 @@
+# Bring Engineering TRL 규칙 정의
+# 한국 공공 R&D / 지자체 / 도로공사 기준으로 재정의
+
+trl_levels:
+  # TRL 1: 기본 원리 관찰
+  1:
+    name: "기본 원리 관찰"
+    one_line: "기본 원리 관찰"
+    key_question: "가능한가?"
+    description: "재난 대응 기술의 기본 원리가 관찰되고 보고됨. 이론적 연구 및 문헌 조사 단계"
+    allowed_activities:
+      - "이론 연구"
+      - "문헌 조사"
+      - "기술 개념 정의"
+      - "재난 관련 기존 연구 조사"
+      - "토목 지식 기반 이론 정립"
+      - "소프트웨어 알고리즘 이론 설계"
+    prohibited_activities:
+      - "실험 계획"
+      - "시제품 제작"
+      - "코드 작성"
+      - "계약 체결"
+      - "하드웨어 설계"
+    required_files:
+      - "TRL1_기본원리_보고서.md"
+      - "TRL1_문헌조사_자료.md"
+      - "TRL1_재난관련_기존연구_조사.md"
+      - "TRL1_기술개념_정의서.md"
+    next_target: 1.5
+    contract_advice:
+      - type: "연구과제"
+        allowed: true
+        note: "기초연구 단계"
+      - type: "용역"
+        allowed: false
+        reason: "TRL 1 단계에서는 용역 계약 불가"
+      - type: "조달"
+        allowed: false
+        reason: "TRL 1 단계에서는 조달 불가"
+
+  # TRL 1.5: 기술 개념/응용 공식화 준비
+  1.5:
+    name: "응용 가능성 탐색"
+    one_line: "응용 가능성 탐색"
+    key_question: "우리 문제에 적용 가능?"
+    description: "기술 개념이 공식화되고 재난 대응 응용 분야가 정의됨"
+    allowed_activities:
+      - "기술 개념 정립"
+      - "재난 대응 응용 분야 정의"
+      - "초기 시뮬레이션 설계"
+      - "소프트웨어 알고리즘 개념 설계"
+      - "토목 지식 기반 응용 분야 분석"
+    prohibited_activities:
+      - "실제 시제품 제작"
+      - "코드 구현"
+      - "현장 실험"
+      - "상업적 계약"
+      - "하드웨어 제작"
+    required_files:
+      - "TRL1.5_기술개념_정의서.md"
+      - "TRL1.5_재난대응_응용분야_분석.md"
+      - "TRL1.5_알고리즘_개념설계.md"
+    next_target: 2
+
+  # TRL 2: 기술 개념/응용 공식화
+  2:
+    name: "기술 개념 형성"
+    one_line: "기술 개념 형성"
+    key_question: "작동하나?"
+    description: "기술 개념이 완전히 공식화되고 재난 대응 시스템으로 응용 분야가 구체화됨"
+    allowed_activities:
+      - "기술 개념 완전 정립"
+      - "재난 대응 시스템 설계"
+      - "초기 시뮬레이션"
+      - "소프트웨어 아키텍처 설계"
+      - "토목 지식 기반 시스템 분석"
+    prohibited_activities:
+      - "실제 시제품 제작"
+      - "코드 구현"
+      - "현장 실험"
+      - "상업적 계약"
+      - "하드웨어 제작"
+    required_files:
+      - "TRL2_기술개념_정의서.md"
+      - "TRL2_재난대응시스템_설계.md"
+      - "TRL2_소프트웨어_아키텍처_설계.md"
+      - "TRL2_토목지식_기반_분석.md"
+    next_target: 2.5
+    contract_advice:
+      - type: "연구과제"
+        allowed: true
+        note: "기초연구 단계"
+      - type: "용역"
+        allowed: false
+        reason: "TRL 2 단계에서는 용역 계약 불가"
+      - type: "조달"
+        allowed: false
+        reason: "TRL 2 단계에서는 조달 불가"
+
+  # TRL 2.5: 분석적/실험적 증명 준비
+  2.5:
+    name: "기술 개념 검증"
+    one_line: "기술 개념 검증"
+    key_question: "충분히 정확한가?"
+    description: "핵심 기능의 분석적/실험적 증명을 위한 준비 단계"
+    allowed_activities:
+      - "실험 계획 수립"
+      - "분석 방법론 설계"
+      - "초기 프로토타입 설계"
+      - "소프트웨어 알고리즘 상세 설계"
+      - "토목 지식 기반 실험 설계"
+    prohibited_activities:
+      - "실제 실험 실행"
+      - "코드 구현"
+      - "현장 설치"
+      - "상업적 계약"
+      - "하드웨어 제작"
+    required_files:
+      - "TRL2.5_실험계획서.md"
+      - "TRL2.5_분석방법론_설계.md"
+      - "TRL2.5_프로토타입_설계.md"
+    next_target: 3
+
+  # TRL 3: 분석적/실험적 증명
+  3:
+    name: "PoC 시작"
+    one_line: "PoC 시작"
+    key_question: "웹에서 쓸 수 있나?"
+    description: "재난 대응 시스템의 핵심 기능이 분석적/실험적으로 증명됨"
+    allowed_activities:
+      - "실험실 실험"
+      - "분석적 검증"
+      - "초기 프로토타입 개발"
+      - "소프트웨어 알고리즘 구현 및 테스트"
+      - "토목 지식 기반 실험 실행"
+    prohibited_activities:
+      - "현장 설치"
+      - "상업적 계약"
+      - "대규모 제작"
+      - "하드웨어 제작"
+    required_files:
+      - "TRL3_실험계획서.md"
+      - "TRL3_실험결과_보고서.md"
+      - "TRL3_소프트웨어_알고리즘_구현보고서.md"
+      - "TRL3_토목지식_기반_실험결과.md"
+    next_target: 4
+    contract_advice:
+      - type: "연구과제"
+        allowed: true
+        note: "기초연구 단계"
+      - type: "용역"
+        allowed: false
+        reason: "TRL 3 단계에서는 용역 계약 불가"
+      - type: "조달"
+        allowed: false
+        reason: "TRL 3 단계에서는 조달 불가"
+
+  # TRL 4: 실험실 환경에서 구성요소 검증
+  4:
+    name: "실험실 환경에서 구성요소 검증"
+    description: "구성요소가 실험실 환경에서 검증됨"
+    allowed_activities:
+      - "실내 Mock-up 제작"
+      - "성능지표 정의"
+      - "데이터셋 구축"
+      - "실험실 테스트"
+    prohibited_activities:
+      - "지자체 계약"
+      - "구조물 고정 설치"
+      - "상업적 판매"
+    required_files:
+      - "TRL4_실험계획서.md"
+      - "데이터_정의서.md"
+      - "Mock-up_제작_보고서.md"
+    next_target: 5
+    contract_advice:
+      - type: "연구과제"
+        allowed: true
+        note: "기초연구 단계"
+      - type: "용역"
+        allowed: false
+        reason: "TRL 4 단계에서는 용역 계약 위험"
+      - type: "조달"
+        allowed: false
+        reason: "TRL 4 단계에서는 조달 불가"
+
+  # TRL 5: 관련 환경에서 구성요소 검증
+  5:
+    name: "관련 환경에서 구성요소 검증"
+    description: "구성요소가 관련 환경에서 검증됨"
+    allowed_activities:
+      - "관련 환경 테스트"
+      - "초기 PoC 계획"
+      - "성능 데이터 수집"
+    prohibited_activities:
+      - "대규모 상업 계약"
+      - "영구 설치"
+    required_files:
+      - "TRL5_검증계획서.md"
+      - "성능데이터_분석.md"
+    next_target: 5.5
+    contract_advice:
+      - type: "연구과제"
+        allowed: true
+        note: "적합"
+      - type: "용역"
+        allowed: false
+        reason: "TRL 5 단계에서는 용역 계약 위험"
+      - type: "조달"
+        allowed: false
+        reason: "TRL 5 단계에서는 조달 불가"
+
+  # TRL 5.5: 현장 실증 준비 (Bring Engineering 특화)
+  5.5:
+    name: "현장 실증 준비"
+    description: "현장 실증을 위한 PoC 준비 단계"
+    allowed_activities:
+      - "PoC 시나리오 작성"
+      - "현장 답사"
+      - "실험 장비 준비"
+      - "협력사 계약 (PoC용)"
+    prohibited_activities:
+      - "지자체 영구 계약"
+      - "대규모 구조물 설치"
+      - "상업적 판매"
+    required_files:
+      - "TRL5.5_PoC_시나리오.md"
+      - "현장답사_보고서.md"
+      - "실험장비_목록.md"
+      - "협력사_계약서_템플릿.md"
+    next_target: 6
+    contract_advice:
+      - type: "연구과제"
+        allowed: true
+        note: "적합"
+      - type: "시범사업"
+        allowed: true
+        note: "PoC 단계로 적합"
+      - type: "용역"
+        allowed: false
+        reason: "TRL 5.5 단계에서는 용역 계약 위험. TRL 6.0 이상 권장"
+      - type: "조달"
+        allowed: false
+        reason: "TRL 5.5 단계에서는 조달 불가"
+
+  # TRL 6: 관련 환경에서 시스템/하위시스템 검증
+  6:
+    name: "관련 환경에서 시스템/하위시스템 검증"
+    description: "시스템/하위시스템이 관련 환경에서 검증됨"
+    allowed_activities:
+      - "현장 PoC 실행"
+      - "시스템 통합 테스트"
+      - "용역 계약 (제한적)"
+    prohibited_activities:
+      - "대규모 상업 계약"
+      - "영구 설치 (일부 예외)"
+    required_files:
+      - "TRL6_PoC_보고서.md"
+      - "시스템통합_테스트결과.md"
+    next_target: 7
+    contract_advice:
+      - type: "연구과제"
+        allowed: true
+        note: "적합"
+      - type: "시범사업"
+        allowed: true
+        note: "적합"
+      - type: "용역"
+        allowed: true
+        note: "제한적 용역 가능. 주의 필요"
+      - type: "조달"
+        allowed: false
+        reason: "TRL 6 단계에서는 조달 불가"
+
+  # TRL 7: 운영 환경에서 시스템 시연
+  7:
+    name: "운영 환경에서 시스템 시연"
+    description: "시스템이 운영 환경에서 시연됨"
+    allowed_activities:
+      - "운영 환경 시연"
+      - "실증 사업 실행"
+      - "용역 계약"
+    prohibited_activities:
+      - "대규모 조달 (일부 예외)"
+    required_files:
+      - "TRL7_시연보고서.md"
+      - "실증사업_결과보고서.md"
+    next_target: 8
+    contract_advice:
+      - type: "연구과제"
+        allowed: true
+        note: "적합"
+      - type: "시범사업"
+        allowed: true
+        note: "적합"
+      - type: "용역"
+        allowed: true
+        note: "용역 계약 가능"
+      - type: "조달"
+        allowed: false
+        reason: "TRL 7 단계에서는 조달 제한적"
+
+  # TRL 8: 실제 시스템 완성 및 인증
+  8:
+    name: "실제 시스템 완성 및 인증"
+    description: "실제 시스템이 완성되고 인증됨"
+    allowed_activities:
+      - "시스템 완성"
+      - "인증 획득"
+      - "상업적 계약"
+    prohibited_activities: []
+    required_files:
+      - "TRL8_인증서류.md"
+      - "시스템완성_보고서.md"
+    next_target: 9
+    contract_advice:
+      - type: "연구과제"
+        allowed: true
+        note: "적합"
+      - type: "시범사업"
+        allowed: true
+        note: "적합"
+      - type: "용역"
+        allowed: true
+        note: "용역 계약 가능"
+      - type: "조달"
+        allowed: true
+        note: "조달 가능"
+
+  # TRL 9: 실제 시스템이 운영 환경에서 증명
+  9:
+    name: "실제 시스템이 운영 환경에서 증명"
+    description: "실제 시스템이 운영 환경에서 증명됨"
+    allowed_activities:
+      - "운영 환경 운영"
+      - "모든 형태의 계약"
+    prohibited_activities: []
+    required_files:
+      - "TRL9_운영보고서.md"
+    next_target: null
+    contract_advice:
+      - type: "연구과제"
+        allowed: true
+        note: "적합"
+      - type: "시범사업"
+        allowed: true
+        note: "적합"
+      - type: "용역"
+        allowed: true
+        note: "용역 계약 가능"
+      - type: "조달"
+        allowed: true
+        note: "조달 가능"
+
